@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+dist/
+build/
+.Python
+venv/
+.venv/
+*.db
+*.sqlite
+
+# Node
+node_modules/
+dist/
+.cache/
+
+# Environment — NEVER commit these
+.env
+.env.local
+.env.production
+*.log
+
+# Uploads (local only — production uses Supabase Storage)
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# Test artifacts
+/tmp/
+*.pdf
+backend/test_supabase.py
+
+# IDE / OS
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+.env.bak*
